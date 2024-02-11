@@ -14,3 +14,12 @@
 ![](https://github.com/Suvedhaaarul/73772127152/blob/main/status.png)
 ### git reset - This command is used to reset the changes that are after a commit.
 ![](https://github.com/Suvedhaaarul/73772127152/blob/main/reset.png)
+### git stash - This command is used to temporarily save the changes in local that can be used afterwards
+![](https://github.com/Suvedhaaarul/73772127152/blob/main/stash.png)
+### Pull Requests
+![](https://github.com/Suvedhaaarul/73772127152/blob/main/pull%20request.png)
+### Branching - git branch and git checkout - Used to move the haed from one branch to another.
+![](https://github.com/Suvedhaaarul/73772127152/blob/main/branch.png)
+### Merging and Merge conflicts
+![](https://github.com/Suvedhaaarul/73772127152/blob/main/merge%20conflict.png)
+
