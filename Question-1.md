@@ -22,4 +22,6 @@
 ![](https://github.com/Suvedhaaarul/73772127152/blob/main/branch.png)
 ### Merging and Merge conflicts
 ![](https://github.com/Suvedhaaarul/73772127152/blob/main/merge%20conflict.png)
+### Branch Protection rules
+![](https://github.com/Suvedhaaarul/73772127152/blob/main/branch%20protection%20rule.png)
 
