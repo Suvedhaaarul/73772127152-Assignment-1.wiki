@@ -19,7 +19,7 @@
 ### Pull Requests
 ![](https://github.com/Suvedhaaarul/73772127152/blob/main/pull%20request.png)
 ### Branching - git branch and git checkout - Used to move the haed from one branch to another.
-![](https://github.com/Suvedhaaarul/73772127152/blob/main/branch.png)
+![](https://github.com/Suvedhaaarul/73772127152/blob/main/checkout.png)
 ### Merging and Merge conflicts
 ![](https://github.com/Suvedhaaarul/73772127152/blob/main/merge%20conflict.png)
 ### Branch Protection rules
